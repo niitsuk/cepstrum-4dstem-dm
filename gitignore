@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large/generated analysis data
+*.npy
+*.tif
+*.tiff
+
+# Common output directories
+results/
+dictionary/
+dictionary_templates/
+PF_*/
+_intermediate/
